@@ -100,7 +100,7 @@ original_work: "" (empty)
 
 ## Deployment & Test Evidence
 
-- **Contract Address:** `[YOUR_DEPLOYED_CONTRACT_ADDRESS_HERE]`
+- **Contract Address:** `0xEE3Dd9a8523d51EDd124B8e776F1664eF1dbf054`
 - **Network:** `studionet`
 
 ### Worked Example
